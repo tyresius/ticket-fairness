@@ -11,17 +11,17 @@ wrong.
 Capping platform service fees is good policy. In our model, the
 Government's announced package, a face-value resale ceiling plus a cap on
 platform fees, already leaves fans better off on average than today's
-unregulated market at most levels of demand. But pairing the fee cap with a
-**face-value resale ceiling** gives up a second, separate gain for fans.
-Whether face-value ceilings can be enforced is also uncertain. Ireland
+unregulated market at most levels of demand. However, failure to effectively model and set the 
+**resale ceiling** gives up additional gains for fans and leads to either ineffective markets or enforcement costs.
+Whether ceilings can be enforced at all is also uncertain. Ireland
 reports no prosecutions in five years, and early reports from Ontario
 describe sellers moving to informal channels, but neither has yet been
 measured.
 
 Our recommendation is to set the ceiling in a fixed **20–30% band above the
-original price instead of at zero, and keep every other element of the
+original price, and keep every other element of the
 Government's announced package.** In our simulation that leaves fans better
-off on average than the same package with a face-value ceiling. It does so at
+off on average than the same package with any other published ceiling. It does so at
 both ends of the band, at every level of demand we tested, and under each of
 the three ways we scored the cost of high prices. Under our baseline
 assumptions it also holds professional resellers to modest model-implied
@@ -53,21 +53,19 @@ Before tickets go on sale, most fans want broadly the same thing: a fair
 chance at a ticket at a fair price. Once tickets are allocated, that public
 splits. Fans who got tickets now hold something of value, and their interest
 shifts toward the freedom to pass it on if their plans change. Fans who
-missed out want access, and a route to it. Reform is designed for people
-standing in the queue, then enforced on a population where many have
-already sat down.
+missed out want access, and a route to it, even if, in some cases, they must pay above face-value. Reform is designed to modify the incentives for buying a ticket one may not use, and enforced against a population seeking a ticket after the initial sale. 
+
 
 That is why we model fans as distinct groups with interests that can
-diverge. These are committed fans who will pay several times face value,
+diverge. These are committed megafans who, if they miss an initial offering, will pay several times face value,
 regular attendees, and occasional buyers. Treating fans as one group who
 simply want cheap tickets points toward the cheapest possible ceiling.
 Treating them as groups shows what that ceiling costs: the lawful route by
 which tickets reach fans who missed the on-sale.
 
-## Touts are better governed than banned
+## Scalpers are legitimate market players but need to be governed
 
-The instinct behind a face-value cap is that touts are parasites and the
-right number of them is zero. The evidence is more mixed than that.
+The intent behind many resale cap is to eliminate scalpers, treating them as market parasites. The evidence is more mixed than that.
 
 Peer-reviewed work on this market (Leslie and Sorensen, *Review of Economic
 Studies*, 2014) finds that resale improves allocation by around 5%: tickets
