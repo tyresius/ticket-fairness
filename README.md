@@ -2,18 +2,18 @@
 
 **An agent-based model of ticket-resale price ceilings, and a test of whether a rule stays acceptable after people's positions change.**
 
-Governments are capping ticket resale. The UK's announced plan is a face-value ceiling plus a cap on platform fees. Ontario capped resale at the original price in April 2026; Washington, D.C. allows up to 10% above it from January 2027. This project asks what level of ceiling actually serves fans, once you model:
+Governments are capping ticket resale. The UK's announced plan is a face-value ceiling plus a cap on platform fees. Ontario capped resale at the original price in April 2026; Washington, D.C. allows up to 10% above it from January 2027. This project asks what level of ceiling actually serves market participants, once you model:
 
-- **who the fans are**, since they are not one group with one interest;
-- **how professional resellers adapt**, including moving trade off-platform;
-- **how preferences change** once some fans hold tickets and others don't.
+- **who the players are**, ticket purchasers are not one group with one interest but a mixture of individuals with different incentives based on their level of fandom and desire for resale;
+- **how professional resellers adapt**, this includes behavior at initial sale, resale on platforms, and moving trade off-platform into black or gray markets in response to price caps;
+- **how preferences change** having a ticket or not impacts an individuals valuation of the ticket and preferences regarding resale.
 
 **Read the policy brief: [`POLICY_BRIEF.md`](POLICY_BRIEF.md).** It recommends keeping the fee cap but setting a fixed resale ceiling of 20–30% above the original price, not face value. That recommendation is a conditional, simulation-based policy argument, with the conditions stated.
 
 ## What the model does
 
-- **Three groups of fans:** committed fans who will pay several times face value, regular attendees, and occasional buyers. They differ in willingness to pay, attendance, and how they behave when their plans change.
-- **Professional resellers modelled as adaptive predators ("wolves").** They enter and leave the market on expected margin, compete for primary inventory, mark down unsold stock, and route tickets to an off-platform market when it pays. That market clears at negotiated prices.
+- **Acknowledges multiple concert-goer profiles:** megafans who will pay several times face value, regular attendees, and occasional buyers. They differ in willingness to pay, attendance, and how they behave when their plans change.
+- **Treats Professional resellers as adaptive predators ("wolves").** They enter and leave the market on expected margin, compete for primary inventory, mark down unsold stock, and route tickets to an off-platform market when it pays. That market clears at negotiated prices.
 - **Platform fees, fraud risk and enforcement costs.** The model assumes caps are enforced on-platform against a known original price, a "price of record" for each ticket. It states this as an assumption.
 - **Every fan scored individually,** before and after the primary sale, under three different judgements of how much a high price harms a fan.
 
